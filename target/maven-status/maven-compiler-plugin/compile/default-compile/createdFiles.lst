@@ -1,0 +1,5 @@
+com\vehicle\management\VehicleManagementApplication.class
+com\vehicle\management\controller\VehicleController.class
+com\vehicle\management\entity\Vehicle.class
+com\vehicle\management\repository\VehicleRepository.class
+com\vehicle\management\service\VehicleService.class
